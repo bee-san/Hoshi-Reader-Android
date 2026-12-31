@@ -5,6 +5,10 @@ Release notes for v1.4.0 and earlier are in [CHANGELOG_ARCHIVE.md](CHANGELOG_ARC
 
 ## [Unreleased]
 
+### Changed
+
+- Updates are checked against this fork's own releases and never offer prerelease builds.
+
 ## [v1.6.0] - 2026-12-21
 
 ### Added
