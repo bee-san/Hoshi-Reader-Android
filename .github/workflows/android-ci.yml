@@ -1,5 +1,6 @@
 ---
 name: Android CI
+# Workflow runs on pull requests and on pushes to main.
 
 "on":
   pull_request:
